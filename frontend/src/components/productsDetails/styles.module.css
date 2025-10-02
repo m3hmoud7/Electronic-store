@@ -1,0 +1,62 @@
+.mySwiper2 {
+  height: 80%;
+  width: 100%;
+}
+
+.mySwiper2 img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mySwiper {
+  position: relative; 
+  height: 20%;
+  box-sizing: border-box;
+  padding: 10px 0;
+}
+
+.mySwiper .swiper-slide {
+  width: 25%;
+  height: 100%;
+  opacity: 1; 
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.3s ease;
+}
+
+.mySwiper .swiper-slide-thumb-active {
+  border-bottom: 2px solid green; 
+}
+
+.mySwiper img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mySwiper :global(.swiper-button-prev),
+.mySwiper :global(.swiper-button-next) {
+  top: 60%; 
+  transform: translateY(-50%);
+  color: #000;
+  width: 30px;   
+  height: 30px;  
+  z-index: 10;
+  border-radius: 50%;
+  background-color: #99999999;
+}
+
+.mySwiper :global(.swiper-button-prev::after),
+.mySwiper :global(.swiper-button-next::after) {
+  font-size: 20px; 
+}
+
+.mySwiper :global(.swiper-button-prev) {
+  left: 0;
+}
+
+.mySwiper :global(.swiper-button-next) {
+  right: 0;
+}

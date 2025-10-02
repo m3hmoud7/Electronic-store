@@ -1,0 +1,43 @@
+.btn {
+  min-width: 150px;
+  height: 47.2px;
+  color: #000;
+  background-color: #fff;
+  padding: 13px 10px;
+  border: 2px solid #e5e5e5;
+  font-size: 20px;
+  font-weight: 500;
+  border-radius: 4px;
+  text-transform: uppercase;
+  font-weight: 500;
+  cursor: pointer;
+  position: relative;
+}
+
+.btn.active {
+  background: #0163d2;
+  border-color: #0163d2;
+  color: #fff;
+}
+
+.btn::before {
+  background-color: #0163d2;
+  content: "";
+  height: 2px;
+  width: 100%;
+  position: absolute;
+  opacity: 0;
+  visibility: hidden;
+  left: 0px;
+  right: 0px;
+  bottom: -22px;
+  transition: all 0.4s ease-out;
+}
+
+
+.btn.active::before,
+.btn:hover::before {
+  opacity: 1;
+  visibility: visible;
+
+}
